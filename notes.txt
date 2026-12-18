@@ -1,4 +1,8 @@
 hello git!
+<<<<<<< HEAD
 hi 
 good evening
 
+=======
+good morning
+>>>>>>> c81a76e100c7ecba5f9c8c9aed29d3f7f4abd787
